@@ -160,8 +160,6 @@ superstore-agent-ai-analyst/
 │   ├── 01_data_preparation.ipynb
 │   └── 02_text_to_sql.ipynb
 │
-├── src/
-│
 ├── app.py
 ├── Iniciar Superstore.bat
 └── README.md
